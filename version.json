@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.3",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.3/Nocturnia-Launcher-Setup-1.0.3.exe",
-  "launcherSha256": "5bc13e1d9439275aa2924668322c3d119a0657d844ce53d5f090c25ba8490e7d",
+  "launcherVersion": "1.0.4",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.4/Nocturnia-Launcher-Setup-1.0.4.exe",
+  "launcherSha256": "116c8d1772a4a8a5dcd187dcd00366c6b3cadbcc4858220bcc3d1a929b9fa7d7",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.5.1/nocturnia-core.bin",
-  "clientSha256": "d250a12eb07906a02570002f0d4aa703b5df8cde9b708e34ee641c10cd6a549b",
-  "changelog": "Correction des previews d'armes (AMD/Intel) et synchronisation quasi-instantanee et fiable du logo N dans le Tab."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.4/nocturnia-core.bin",
+  "clientSha256": "1e9defba0dca0eaea036185f5b96f6f5ce9bcfbf06dd432e03fdeab87128021b",
+  "changelog": "Durcissement complet : coffre-fort natif Rust, rotation des cles v2, Electron Fuses verrouilles et obfuscation renforcee."
 }
