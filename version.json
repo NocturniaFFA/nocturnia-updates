@@ -3,8 +3,8 @@
   "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.3/Nocturnia-Launcher-Setup-1.0.3.exe",
   "launcherSha256": "5bc13e1d9439275aa2924668322c3d119a0657d844ce53d5f090c25ba8490e7d",
   "mandatory": true,
-  "clientVersion": "1.5.0",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.2/nocturnia-core.bin",
-  "clientSha256": "887e936b69db8ba62122d4346be27b31d6ffb4fd76afc62aee83eacd81936fe8",
-  "changelog": "Correction de l'installation automatique et du relancement du launcher sur Windows."
+  "clientVersion": "1.5.1",
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.5.1/nocturnia-core.bin",
+  "clientSha256": "d250a12eb07906a02570002f0d4aa703b5df8cde9b708e34ee641c10cd6a549b",
+  "changelog": "Correction des previews d'armes (AMD/Intel) et synchronisation quasi-instantanee et fiable du logo N dans le Tab."
 }
