@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.4",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.4/Nocturnia-Launcher-Setup-1.0.4.exe",
-  "launcherSha256": "116c8d1772a4a8a5dcd187dcd00366c6b3cadbcc4858220bcc3d1a929b9fa7d7",
+  "launcherVersion": "1.0.5",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.5/Nocturnia-Launcher-Setup-1.0.5.exe",
+  "launcherSha256": "a2fd2ae387a223c939684b28d119ea053cacadafc74840d6ead8de22b05cd43b",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.4/nocturnia-core.bin",
-  "clientSha256": "1e9defba0dca0eaea036185f5b96f6f5ce9bcfbf06dd432e03fdeab87128021b",
-  "changelog": "Durcissement complet : coffre-fort natif Rust, rotation des cles v2, Electron Fuses verrouilles et obfuscation renforcee."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.5/nocturnia-core.bin",
+  "clientSha256": "8f133c611084e1ae75c876a993c6461d6227a1ad08e60295e309bc0b2c82437d",
+  "changelog": "Chiffrement ChaCha20 + Deflate en RAM des 977 modeles 3D, textures et shaders (AssetSource), en plus du coffre-fort Rust v2."
 }
