@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.5",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.5/Nocturnia-Launcher-Setup-1.0.5.exe",
-  "launcherSha256": "a2fd2ae387a223c939684b28d119ea053cacadafc74840d6ead8de22b05cd43b",
+  "launcherVersion": "1.0.6",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.6/Nocturnia-Launcher-Setup-1.0.6.exe",
+  "launcherSha256": "d4693c03190a3b461a354754178c8613835e78eba48ad82aabee4f07e8d5cefb",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.5/nocturnia-core.bin",
-  "clientSha256": "8f133c611084e1ae75c876a993c6461d6227a1ad08e60295e309bc0b2c82437d",
-  "changelog": "Chiffrement ChaCha20 + Deflate en RAM des 977 modeles 3D, textures et shaders (AssetSource), en plus du coffre-fort Rust v2."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.6/nocturnia-core.bin",
+  "clientSha256": "ef520bc61476a7674e98482cd841d00f625f55ee525fdafc34ff9cb40f2e50b0",
+  "changelog": "Corrections skins Steve au changement de pack, crash Broadcast Settings, crash recherche multi-sections, et valeurs par defaut Verre liquide + Confortable."
 }
