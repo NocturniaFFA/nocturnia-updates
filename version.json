@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.6",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.6/Nocturnia-Launcher-Setup-1.0.6.exe",
-  "launcherSha256": "d4693c03190a3b461a354754178c8613835e78eba48ad82aabee4f07e8d5cefb",
+  "launcherVersion": "1.0.7",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.7/Nocturnia-Launcher-Setup-1.0.7.exe",
+  "launcherSha256": "637ee281963200ccad961a8e9885bbaa17c297de61bdf8662b0cc8db2d217f14",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.6/nocturnia-core.bin",
-  "clientSha256": "ef520bc61476a7674e98482cd841d00f625f55ee525fdafc34ff9cb40f2e50b0",
-  "changelog": "Corrections skins Steve au changement de pack, crash Broadcast Settings, crash recherche multi-sections, et valeurs par defaut Verre liquide + Confortable."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.7/nocturnia-core.bin",
+  "clientSha256": "440aa9f0e23a3ece260a17a8dc93de1881eca014674b528c05f598fed9240593",
+  "changelog": "Ajout du module Hurt Cam (section Modules) et suppression des fenetres CMD lors des mises a jour et du lancement."
 }
