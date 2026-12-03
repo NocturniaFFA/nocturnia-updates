@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.7",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.7/Nocturnia-Launcher-Setup-1.0.7.exe",
-  "launcherSha256": "637ee281963200ccad961a8e9885bbaa17c297de61bdf8662b0cc8db2d217f14",
+  "launcherVersion": "1.0.8",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.8/Nocturnia-Launcher-Setup-1.0.8.exe",
+  "launcherSha256": "0c28af482dd1460959fac2a7b1e25e32def48f67d7de88cc7049b446166b8346",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.7/nocturnia-core.bin",
-  "clientSha256": "440aa9f0e23a3ece260a17a8dc93de1881eca014674b528c05f598fed9240593",
-  "changelog": "Ajout du module Hurt Cam (section Modules) et suppression des fenetres CMD lors des mises a jour et du lancement."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.8/nocturnia-core.bin",
+  "clientSha256": "848b9654cb8876d1eff0f919d083f2ee2acd6476b74115ecad9afdff6921d247",
+  "changelog": "Correctif audio Mumble Opus (trames 2.5 a 120ms, jitter buffer + PLC) et chiffrement des tokens Microsoft via DPAPI (safeStorage)."
 }
