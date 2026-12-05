@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.8",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.8/Nocturnia-Launcher-Setup-1.0.8.exe",
-  "launcherSha256": "0c28af482dd1460959fac2a7b1e25e32def48f67d7de88cc7049b446166b8346",
+  "launcherVersion": "1.0.9",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.9/Nocturnia-Launcher-Setup-1.0.9.exe",
+  "launcherSha256": "f30f2ac1c486ab71576ea7cd38912c774bd5eb8189ae41e7f7f6c369818e8b8f",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.8/nocturnia-core.bin",
-  "clientSha256": "848b9654cb8876d1eff0f919d083f2ee2acd6476b74115ecad9afdff6921d247",
-  "changelog": "Correctif audio Mumble Opus (trames 2.5 a 120ms, jitter buffer + PLC) et chiffrement des tokens Microsoft via DPAPI (safeStorage)."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.9/nocturnia-core.bin",
+  "clientSha256": "5a37d780728c5676be8cfdee240a2ee8c328ee65bc0cc3ca580f33b33962183b",
+  "changelog": "Corrections Freelook, animations couteaux, Gap PvP, packs de textures (latin1/UTF-8/nested), plus modules Copier Tchat clic droit, Nickname, Screenshot F2 et FOV Changer."
 }
