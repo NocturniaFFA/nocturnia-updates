@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.12",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.12/Nocturnia-Launcher-Setup-1.0.12.exe",
-  "launcherSha256": "d928d7cae2201e55507eb990c3c274d3fdbdc60aeca9ba904c50c65c741e7214",
+  "launcherVersion": "1.0.13",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.13/Nocturnia-Launcher-Setup-1.0.13.exe",
+  "launcherSha256": "49692663cc1299b50fcbb00782ec9bf9685b78e670e8a0c169fffbc231569ff2",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.12/nocturnia-core.bin",
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.13/nocturnia-core.bin",
   "clientSha256": "ce835f1809ae84ec1c3fcd6546bea908a903105f8bf0878e89538014659ec1ad",
-  "changelog": "Moteurs FPS niveau Lunar (Render Regions, HUD Caching 60/90 Hz, Smart Animations, nuages GPU, blit GL30, /nc perf), correctifs Scoreboard/panneaux HUD et menu Misc."
+  "changelog": "Correction du blocage Windows 11 Smart App Control (Un_A.exe) et du spam de mise a jour (suppression de l'ancien desinstalleur/cmd.exe NSIS + coupe-circuit anti-boucle)."
 }
