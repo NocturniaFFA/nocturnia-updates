@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.11",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.11/Nocturnia-Launcher-Setup-1.0.11.exe",
-  "launcherSha256": "d83ce3f65ab907568c071f75112e65022f5c89b62878ae32b75718273047d526",
+  "launcherVersion": "1.0.12",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.12/Nocturnia-Launcher-Setup-1.0.12.exe",
+  "launcherSha256": "d928d7cae2201e55507eb990c3c274d3fdbdc60aeca9ba904c50c65c741e7214",
   "mandatory": true,
   "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.11/nocturnia-core.bin",
-  "clientSha256": "6b86e76197fe706f0e61cf82d1ddb2b53a55b5969465107a39abb44aa8cf7c35",
-  "changelog": "Correctif crash Mixin à la connexion serveur (MixinPerfEntityRendererOpt / MixinPerfWorldClient / MixinGuiScreenResourcePacks) et VBO matériels activés après Forge."
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.12/nocturnia-core.bin",
+  "clientSha256": "ce835f1809ae84ec1c3fcd6546bea908a903105f8bf0878e89538014659ec1ad",
+  "changelog": "Moteurs FPS niveau Lunar (Render Regions, HUD Caching 60/90 Hz, Smart Animations, nuages GPU, blit GL30, /nc perf), correctifs Scoreboard/panneaux HUD et menu Misc."
 }
