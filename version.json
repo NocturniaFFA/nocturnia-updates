@@ -1,10 +1,10 @@
 {
-  "launcherVersion": "1.0.13",
-  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.13/Nocturnia-Launcher-Setup-1.0.13.exe",
-  "launcherSha256": "49692663cc1299b50fcbb00782ec9bf9685b78e670e8a0c169fffbc231569ff2",
+  "launcherVersion": "2.0.0",
+  "launcherInstallerUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v2.0.0/Nocturnia-Launcher-Setup-2.0.0.exe",
+  "launcherSha256": "b7432442a80a90e1e3942ad048f30e9ef72cce57d4b85530f2d05ad09f6c38bf",
   "mandatory": true,
-  "clientVersion": "1.5.1",
-  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v1.0.13/nocturnia-core.bin",
-  "clientSha256": "ce835f1809ae84ec1c3fcd6546bea908a903105f8bf0878e89538014659ec1ad",
-  "changelog": "Correction du blocage Windows 11 Smart App Control (Un_A.exe) et du spam de mise a jour (suppression de l'ancien desinstalleur/cmd.exe NSIS + coupe-circuit anti-boucle)."
+  "clientVersion": "1.6.0-fabric",
+  "clientUrl": "https://github.com/NocturniaFFA/nocturnia-updates/releases/download/v2.0.0/nocturnia-core.bin",
+  "clientSha256": "c4f3f69799136604871bba9c16410bfb41ab484643f00592819598c4e888f325",
+  "changelog": "Migration majeure vers Legacy Fabric 1.8.9 + Java 21 LTS (Generational ZGC) et chargement 100% en RAM via nocturnia-boot.jar."
 }
